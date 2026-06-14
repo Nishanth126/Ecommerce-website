@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 **REACT JS | PYTHON FLASK | MYSQL**
 
 Login Page Preview
@@ -14,3 +15,7 @@ Admin Page Preview
 User Profile Page Preview
 ![Capeeture](https://github.com/Seojkc/FM-Test/assets/93193151/f57db6d0-250d-454a-89b4-f08fd42d0365)
 
+=======
+# Ecommerce-website
+Developed a full-stack e-commerce web application using React.js for the frontend, Flask for backend APIs, and MySQL for database management.
+>>>>>>> 0810d639d3e50c8f2b2fed46a7391fafe0b878e9
